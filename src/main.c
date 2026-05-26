@@ -35,7 +35,7 @@ void NodosBons(struct TreeNode *root, int maiorAtual, int* cont) {
     }
 }
 
-int GoodNodes(struct TreeNode *root) {
+int goodNodes(struct TreeNode *root) {
     if(root==NULL) {
         return 0;
     }
